@@ -74,6 +74,8 @@ SuiNS https://suins.io/
 
 # Gaming
 
+SuiBets (Decentralized Sports Betting) https://suibets.com - On-chain sports betting platform with verified smart contract, multisig security, and formal verification. https://twitter.com/SuiBets_
+
 Abbys World
 
 Apass
@@ -237,4 +239,3 @@ Peeranha
 Suitter.xyz
 
 Atalntis World Metaverse
-
